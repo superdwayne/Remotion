@@ -10,13 +10,14 @@
     "@remotion/cli": "4.0.409",
     "@remotion/media": "4.0.409",
     "@remotion/three": "4.0.409",
+    "@remotion/transitions": "4.0.409",
     "@remotion/zod-types": "4.0.409",
+    "mediabunny": "1.29.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "4.0.409",
     "three": "0.178.0",
-    "zod": "3.22.3",
-    "mediabunny": "1.29.0"
+    "zod": "3.22.3"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.409",
